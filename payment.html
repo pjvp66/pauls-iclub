@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Make a secure payment to Paul's IClub through Stripe.">
+<title>Payment | Paul's IClub</title>
+<style>
+:root{--navy:#07172d;--navy-light:#102846;--gold:#e2bd76;--white:#f5f7fb;--muted:#bec9d8}
+*{box-sizing:border-box}body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
+nav{background:#061225;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold;color:var(--gold);text-decoration:none}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{color:var(--white);text-decoration:none;font-size:14px}
+nav .links a:hover,nav .links a[aria-current=page]{color:var(--gold)}
+main{flex:1}
+.container{width:min(1000px,90%);margin:auto}
+.hero{text-align:center;padding:70px 0 30px}
+.hero h1{font-size:clamp(30px,5vw,42px);color:var(--gold);margin:0 0 10px}
+.tagline{color:var(--gold);font-size:clamp(18px,3vw,23px);font-style:italic;margin:0}
+.payment-panel{max-width:720px;margin:0 auto 70px;padding:35px;background:var(--navy-light);border:1px solid #334766;border-radius:14px;text-align:center}
+.payment-panel h2{color:var(--gold);font-size:23px;margin:0 0 12px}
+.payment-panel p{color:var(--muted);margin:0 auto;max-width:600px}
+.payment-points{list-style:none;padding:0;margin:22px auto 6px;max-width:420px;text-align:left}
+.payment-points li{position:relative;padding:8px 0 8px 30px;color:var(--white);border-bottom:1px solid #334766}
+.payment-points li:last-child{border-bottom:none}
+.payment-points li::before{content:"\2713";position:absolute;left:4px;color:var(--gold);font-weight:bold}
+.button{display:inline-block;margin-top:22px;padding:15px 32px;background:var(--gold);color:var(--navy);font-weight:bold;font-size:17px;text-decoration:none;border-radius:7px;transition:background .2s}
+.button:hover{background:#f4d698}
+.payment-panel .payment-note{font-size:13px;margin-top:16px}
+footer{text-align:center;padding:30px 20px;background:#061225;border-top:1px solid #334766;color:var(--muted);font-size:14px}
+@media(max-width:700px){nav{justify-content:center}nav .links{justify-content:center}.hero{padding-top:45px}.payment-panel{padding:24px 18px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a class="logo" href="index.html">Paul's IClub</a>
+<div class="links">
+<a href="index.html#wellness">Health & Wellness</a>
+<a href="index.html#order-product">Order Product</a>
+<a href="testimonials.html">Testimonials</a>
+<a href="payment.html" aria-current="page">Payment</a>
+</div>
+</nav>
+<main>
+<header class="hero container">
+<h1>Make a Payment</h1>
+<p class="tagline">Simple, Secure Checkout</p>
+</header>
+<section class="container">
+<div class="payment-panel">
+<h2>Enter Payment Amount</h2>
+<p>Click the button below to open Stripe's secure checkout page. There you can enter the amount you wish to pay and complete your payment.</p>
+<ul class="payment-points">
+<li>Choose your own payment amount</li>
+<li>Processed securely by Stripe</li>
+<li>A receipt is sent to your email</li>
+</ul>
+<a class="button" href="https://buy.stripe.com/00waEZ7TA7Hs8J6fhkaEE00" target="_blank" rel="noopener noreferrer">Make a Secure Payment</a>
+<p class="payment-note">Payment details are entered on Stripe's site and never stored by Paul's IClub.</p>
+</div>
+</section>
+</main>
+<footer>&copy; 2026 Paul's IClub. All rights reserved.<div>Connecting Products, Perspectives &amp; Possibilities!</div></footer>
+</body>
+</html>

@@ -203,11 +203,19 @@ footer p {
 <section class="wellness-products">
   <h2>Featured Wellness Product</h2>
   <div class="product">
+    <div class="product-media">
+      <div class="product-media-item">
     <button type="button" class="main-product-zoom" aria-label="Enlarge FulvicEarth shilajit product image" onclick="document.getElementById('fe-image-dialog').showModal()"><img src="fulvicearth-shilajit.webp" alt="FulvicEarth 100% Pure Himalayan Shilajit Resin jar and box" width="260" height="260" style="display:block;margin:0 auto 24px;max-width:100%;height:auto;border-radius:8px"><span>Click image to enlarge</span></button>
     <dialog id="fe-image-dialog" class="product-image-dialog" aria-label="Enlarged FulvicEarth product image" onclick="if(event.target===this)this.close()">
       <button type="button" class="image-close" aria-label="Close enlarged image" onclick="this.closest('dialog').close()">Close &times;</button>
       <img src="fulvicearth-shilajit.webp" alt="FulvicEarth 100% Pure Himalayan Shilajit Resin jar and box">
     </dialog>
+      </div>
+      <div class="product-media-item product-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/s7-uWgtJV_Q" title="I Tested 10 Shilajit Brands: DON'T Buy Until You See the Results — FulvicEarth" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+        <span class="video-caption">Video from FulvicEarth</span>
+      </div>
+    </div>
     <h3>FulvicEarth – 100% Pure Himalayan Shilajit Resin</h3>
     <p>A natural, fulvic-rich mineral resin from the Himalayas. The maker states it is harvested at 18,000+ ft, sun-dried for 120 days, contains 84%+ fulvic acid and 92+ trace minerals, is fully water soluble, vegan, gluten-free and non-GMO, and is lab tested for purity.</p>
     <p style="margin-top:14px">Sold in 30-, 60-, 90- and 120-day supplies (one to four 30&nbsp;g jars, each with a measuring spoon). Free express shipping to the US, UK and Australia.</p>
@@ -257,6 +265,10 @@ footer p {
   margin: 0 auto;
 }
 
+.product-media { display:flex; justify-content:center; align-items:flex-start; gap:32px; flex-wrap:wrap; margin:0 auto 8px; }
+.product-media-item { flex:0 1 260px; min-width:0; }
+.product-video iframe { display:block; width:100%; max-width:260px; aspect-ratio:9/16; height:auto; margin:0 auto; border:0; border-radius:8px; background:#000; }
+.product-video .video-caption { display:block; margin-top:6px; color:#e6bd73; font-size:14px; }
 .main-product-zoom { display:block; margin:0 auto 20px; padding:0; border:0; background:transparent; color:#e6bd73; font:inherit; cursor:zoom-in; }
 .main-product-zoom img { margin-bottom:6px !important; }
 .main-product-zoom span { display:block; font-size:14px; text-decoration:underline; }
